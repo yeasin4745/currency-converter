@@ -1,4 +1,0 @@
-{
-  "lastUpdate": "2026-04-12T10:00:00Z",
-  "changeSummary": "Implemented Offline Mode with rate caching and a Most Used Currencies tracker for improved UX and reliability."
-}
